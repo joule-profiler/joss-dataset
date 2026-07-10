@@ -4,7 +4,7 @@ This repository contains the dataset and the scripts used for the [JOSS](https:/
 
 The Joule Profiler repository is available [here](https://github.com/joule-profiler/joule-profiler/).
 
-The raw results are available [here](https://filesender.renater.fr/?s=download&token=5845fdda-1921-4352-933b-f12418e0194c) (too heavy for github) and the aggregated results are available in the `data.zip` archive.
+The raw results are available [here](https://filesender.renater.fr/?s=download&token=9435eb84-0cb5-4194-a773-a496e0cf31e4) (too heavy for github) and the aggregated results are available in the `data.zip` archive.
 The notebooks used for benchmarking and vizualization are available in the `notebooks/` folder:
 - `full_comparison.py`: notebook for vizualization of the aggregated data.
 - `prepare_data.py`: notebook for aggregation of the raw results.
@@ -64,7 +64,7 @@ scripts/run_notebook.sh notebooks/{notebook}
 
 This step only requires `uv` to be installed (no Nix environment needed).
 
-The aggregated results are provided in the `data.zip` archive. The raw results are available for download [here](https://filesender.renater.fr/?s=download&token=5845fdda-1921-4352-933b-f12418e0194c).
+The aggregated results are provided in the `data.zip` archive. The raw results are available for download [here](https://filesender.renater.fr/?s=download&token=9435eb84-0cb5-4194-a773-a496e0cf31e4).
 
 To aggregate the raw results, run:
 ```bash
